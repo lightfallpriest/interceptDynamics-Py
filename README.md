@@ -680,8 +680,8 @@ AI-based development tools were used to assist with debugging and documentation 
 
 ### **Ayushman M.**
 
->LinkedIn: https://www.linkedin.com/in/infinitepriest
+>LinkedIn: https://www.linkedin.com/in/lightfallpriest
 
->GitHub: https://github.com/infinitepriest
+>GitHub: https://github.com/lightfallpriest
 
 ---
